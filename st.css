@@ -1,0 +1,117 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background */
+body {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+/* Table Container */
+.tanmay {
+  width: 100%;
+  max-width: 1000px;
+  overflow-x: auto;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.25);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Caption */
+caption {
+  font-size: 28px;
+  font-weight: bold;
+  padding: 15px;
+  color: #202124;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Header Row */
+thead th {
+  background: #2575fc;
+  color: white;
+  padding: 14px;
+  font-size: 18px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+/* Info Title */
+.info-title {
+  font-size: 20px;
+  letter-spacing: 2px;
+  background: #6a11cb;
+}
+
+/* Table Data */
+td, th {
+  padding: 14px 18px;
+  text-align: center;
+  font-size: 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Zebra Row Effect */
+tbody tr:nth-child(odd) {
+  background-color: #f9f9f9;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #eef3ff;
+}
+
+/* Hover Effect */
+tbody tr:hover {
+  background-color: #d6e4ff;
+  transform: scale(1.01);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* Contact Column Styling */
+td:last-child {
+  font-weight: 600;
+  color: #2575fc;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  table {
+    font-size: 14px;
+  }
+  caption {
+    font-size: 22px;
+  }
+}

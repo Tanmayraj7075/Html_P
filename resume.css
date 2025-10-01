@@ -1,0 +1,171 @@
+/* body{
+    background-color: rgba(230, 236, 166, 0.616);
+}
+.T{
+    text-align: center;
+    border: 1.5px solid #9a8888;
+    padding:5px;
+}
+
+img {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 200px;
+    height: 200px;
+    margin-left: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.A{
+    background-color: rgb(141, 202, 202);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.R{
+    text-align: center;
+    margin-top: 100px;
+    margin-left: 150px;
+}
+
+.M{
+    background-color: rgb(226, 134, 134);
+    text-align: center;
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.N {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+} */
+
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+/* Body Styling */
+body {
+  background: beige;
+  color: #333;
+  padding: 40px;
+}
+
+/* Resume Title */
+.T h1 {
+  text-align: center;
+  font-size: 42px;
+  font-weight: bold;
+  color: #2575fc;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Profile Section */
+.A {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.A img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid #2575fc;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+.A .R {
+  font-size: 28px;
+  color: #444;
+  letter-spacing: 1px;
+}
+
+/* Contact Info - All in One Line */
+.N {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* moves to next line on small screen */
+  gap: 20px;
+  list-style: none;
+  margin: 15px 0;
+  font-size: 16px;
+}
+.N li, .N h4 {
+  display: inline;
+}
+.N a {
+  color: #2575fc;
+  text-decoration: none;
+  font-weight: bold;
+}
+.N a:hover {
+  text-decoration: underline;
+}
+
+/* Headings */
+h3 {
+  color: #6a11cb;
+  margin-top: 25px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Horizontal line */
+hr {
+  border: none;
+  border-top: 2px solid #ddd;
+  margin: 10px 0 15px;
+}
+
+/* Paragraphs & Lists */
+p, li {
+  font-size: 16px;
+}
+ul, ol {
+  margin-left: 40px;
+}
+
+/* Project Links */
+ol a {
+  display: inline-block;
+  margin: 5px 0;
+  padding: 6px 14px;
+  background: #2575fc;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 14px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+ol a:hover {
+  background: #6a11cb;
+}
+
+/* Thank You Section */
+.M {
+  text-align: center;
+  margin-top: 40px;
+}
+.M h2 {
+  font-size: 28px;
+  color: #2575fc;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  animation: glow 1.5s infinite alternate;
+}
+
+/* Glow Animation */
+@keyframes glow {
+  from { text-shadow: 0 0 5px #2575fc, 0 0 10px #6a11cb; }
+  to { text-shadow: 0 0 20px #082f72, 0 0 30px #32085e; }
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Machine</title>
+    <link rel="stylesheet" href="atm.css">
+</head>
+<body>
+
+    <div class="atm-container">
+        <h1>ATM Machine</h1>
+
+        <!-- PIN Screen -->
+        <div id="pin-screen">
+            <input type="password" id="pin" placeholder="Enter PIN">
+            <button id="loginBtn">Login</button>
+            <p id="pin-message"></p>
+        </div>
+
+        <!-- Main Menu -->
+        <div id="menu-screen" class="hidden">
+            <p id="balance-display">Balance: ₹0</p>
+            <input type="number" id="amount" placeholder="Enter Amount">
+            <button id="depositBtn">Deposit</button>
+            <button id="withdrawBtn">Withdraw</button>
+            <button id="logoutBtn">Logout</button>
+            <p id="message"></p>
+        </div>
+    </div>
+
+    <script src="atm.js"></script>
+</body>
+</html>

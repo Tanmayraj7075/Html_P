@@ -1,0 +1,125 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", Arial, sans-serif;
+}
+
+/* Body */
+body {
+  background: #0c80b9;
+  display: flex;
+  justify-content: center;
+  padding: 40px 10px;
+  min-height: 100vh;
+}
+
+/* Form Container (Card) */
+.form-container {
+  background: #fff;
+  max-width: 600px;
+  width: 100%;
+  padding: 35px 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Title */
+.form-container h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: #202124;
+  text-align: center;
+}
+
+.form-container .form-description {
+  font-size: 14px;
+  color: #5f6368;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Form Groups */
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #202124;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-bottom: 2px solid #dadce0;
+  outline: none;
+  font-size: 15px;
+  background: transparent;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-bottom: 2px solid #1a73e8;
+  box-shadow: 0px 2px 6px rgba(26, 115, 232, 0.2);
+}
+
+/* Options (radio, checkbox) */
+.option, 
+.form-group label input {
+  margin-top: 6px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: #1a73e8; /* Google blue */
+  cursor: pointer;
+}
+
+.form-group label {
+  font-size: 15px;
+  color: #3c4043;
+  cursor: pointer;
+}
+
+/* Button */
+button {
+  padding: 12px 24px;
+  background: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  width: 100%;
+}
+
+button:hover {
+  background: #1557b0;
+  transform: scale(1.03);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

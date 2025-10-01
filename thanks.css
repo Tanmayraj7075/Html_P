@@ -1,0 +1,65 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body Styling */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Container */
+.tanmay {
+  text-align: center;
+  padding: 40px 60px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  animation: zoomIn 1s ease;
+}
+
+/* Heading */
+.tanmay h1 {
+  font-size: 60px;
+  font-weight: bold;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.8),
+               0 0 30px rgba(37, 117, 252, 0.8),
+               0 0 45px rgba(106, 17, 203, 0.8);
+  animation: glow 2s infinite alternate;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #fff,
+                 0 0 20px #2575fc,
+                 0 0 30px #6a11cb;
+  }
+  to {
+    text-shadow: 0 0 20px #fff,
+                 0 0 30px #6a11cb,
+                 0 0 50px #2575fc;
+  }
+}
